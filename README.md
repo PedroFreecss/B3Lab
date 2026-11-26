@@ -24,7 +24,7 @@ Com 50 séries, o campeão do treino teve Sharpe médio de 0,77 in-sample e caiu
 ## Como rodar
 
 ```bash
-git clone <seu-repo> && cd b3-quant-lab
+git clone B3lab && cd b3-quant-lab
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pytest
